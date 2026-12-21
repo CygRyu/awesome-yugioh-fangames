@@ -81,12 +81,6 @@ Know of a Yu-Gi-Oh! fan game that isn't listed here?
 
 Feel free to suggest it! I'm always interested in discovering new fan-made Yu-Gi-Oh! projects.
 
-Games in this section have been suggested by the community but have not yet been personally covered on the CygRyu YouTube channel.
-
-| Game | Platform | Description | Game Page | Suggested By |
-|---|---|---|---|---|
-| **[Game Name]** | Unknown | Short description or pending review. | [Visit](GAME_URL) | Community |
-
 ---
 
 ## Contributing
