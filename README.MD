@@ -102,7 +102,6 @@ If you know of an interesting Yu-Gi-Oh! fan game that isn't included in this dir
 You can submit a suggestion through:
 
 - **GitHub Issues:** Open an issue with the game's name, project link, and available information.
-- **Pull Requests:** Submit a pull request if you're familiar with editing GitHub repositories.
 - **YouTube:** Leave a suggestion in the comments of my videos or contact me through my channel.
 
 Please note that all additions are subject to review before being included in the directory.
