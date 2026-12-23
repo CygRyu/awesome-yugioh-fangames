@@ -40,6 +40,7 @@ Fan-made Yu-Gi-Oh! games that focus primarily on traditional card duelling, incl
 | Game | Platform | Description | Game Page | YouTube Coverage |
 |---|---|---|---|---|
 | **YGO Duel Origins** | Browser | A browser-based game inspired by classic Power of Chaos dueling. Featuring retro rules (GOAT & Edison), over 3,000 cards, pre-made character decks, and custom deck building, players can challenge solo CPUs or duel online in ranked matches without modern combo complexity. | [Visit](https://duelorigins.online/) | [Watch](https://youtu.be/JK1eOeG8gAE) |
+| **Learn Retro** | Browser | A web-based Yu-Gi-Oh! platform focused on retro formats like Goat and Edison. Featuring step-by-step interactive tutorials for beginners, deck-testing sandbox tools, a roguelike gauntlet mode, online matchmaking, and collectible cosmetic card rarities, it offers an accessible environment for learning and playing classic formats. | [Visit](https://learnretro.com/) | [Watch](https://www.youtube.com/watch?v=3I4d2aKzFv8) |
 
 ## RPGs & Adventure Games
 
@@ -64,6 +65,7 @@ Fan-made card games, online duelling platforms, simulators, and other projects t
 |---|---|---|---|---|
 | **YGO Duel Origins** | Browser | A browser-based game inspired by classic Power of Chaos dueling. Featuring retro rules (GOAT & Edison), over 3,000 cards, pre-made character decks, and custom deck building, players can challenge solo CPUs or duel online in ranked matches without modern combo complexity. | [Visit](https://duelorigins.online/) | [Watch](https://youtu.be/JK1eOeG8gAE) |
 | **Duelist World** | Windows, Android | A card game combining story campaigns, puzzle duels, and custom deck building across diverse duel formats. Players can replay classic anime and legacy game storylines, create custom cards and duelists, collect booster packs, and duel using rules ranging from retro spinoffs to modern mechanics. | [Visit](https://czeak6464.itch.io/duel-world) | [Watch](https://youtu.be/iIdZjmH4__E) |
+| **Learn Retro** | Browser | A web-based Yu-Gi-Oh! platform focused on retro formats like Goat and Edison. Featuring step-by-step interactive tutorials for beginners, deck-testing sandbox tools, a roguelike gauntlet mode, online matchmaking, and collectible cosmetic card rarities, it offers an accessible environment for learning and playing classic formats. | [Visit](https://learnretro.com/) | [Watch](https://www.youtube.com/watch?v=3I4d2aKzFv8) |
 
 ## Other Fan Projects
 
@@ -73,6 +75,7 @@ Other interesting Yu-Gi-Oh! fan-made games and projects that don't fit neatly in
 |---|---|---|---|---|
 | **YGO Idle** | Browser | A card game combining classic dueling with idle game progression. Players battle campaign duelists to earn currency for booster packs and deck building, utilizing an optional auto-battle mode to automate duels and farm rewards. | [Visit](https://ygoidle.com/) | [Watch](https://youtu.be/SdHRKoy7Fes) |
 | **Duelist World** | Windows, Android | A card game combining story campaigns, puzzle duels, and custom deck building across diverse duel formats. Players can replay classic anime and legacy game storylines, create custom cards and duelists, collect booster packs, and duel using rules ranging from retro spinoffs to modern mechanics. | [Visit](https://czeak6464.itch.io/duel-world) | [Watch](https://youtu.be/iIdZjmH4__E) |
+| **Learn Retro** | Browser | A web-based Yu-Gi-Oh! platform focused on retro formats like Goat and Edison. Featuring step-by-step interactive tutorials for beginners, deck-testing sandbox tools, a roguelike gauntlet mode, online matchmaking, and collectible cosmetic card rarities, it offers an accessible environment for learning and playing classic formats. | [Visit](https://learnretro.com/) | [Watch](https://www.youtube.com/watch?v=3I4d2aKzFv8) |
 
 ---
 
