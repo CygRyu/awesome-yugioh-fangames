@@ -90,6 +90,10 @@ Know of a Yu-Gi-Oh! fan game that isn't listed here? Feel free to suggest it! I'
 
 (Games in this section have been suggested by the community but haven't yet been featured on the CygRyu YouTube channel. Their inclusion doesn't necessarily mean they've been personally played or reviewed.)
 
+| Game | Platform | Description | Game Page | YouTube Coverage |
+|---|---|---|---|---|
+| **YGO Evolution** | Browser | A fan revival of the 2008 MMO *Yu-Gi-Oh! Online 2: Duel Evolution*. Players walk around Duel Academy and other areas, open packs, build decks, trade, and duel other players or characters like Yugi, Kaiba, and Jaden. Includes a GX Season 1 story, a 5D's world with Synchro Summoning, and both classic and modern interfaces. | [Visit](https://ygoevolution.com/) | [Trailer](https://youtu.be/aHo7VVmXm3k) |
+
 ---
 
 ## Contributing
