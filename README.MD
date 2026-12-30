@@ -2,7 +2,7 @@
 
 A curated collection of unofficial Yu-Gi-Oh! fan games, fangame projects, and community creations.
 
-This list aims to help Yu-Gi-Oh! fans discover interesting fan-made games across different genres and platforms, from traditional duelling games to roguelikes, RPGs, deckbuilders, and more. This is not a ranked list. They are sorted based on coverage date.
+This list aims to help Yu-Gi-Oh! fans discover interesting fan-made games across different genres and platforms, from traditional duelling games to roguelikes, RPGs, deckbuilders, and more. This is not a ranked list. They are sorted based on coverage date (oldest ones on top).
 
 Maintained by [CygRyu](https://www.youtube.com/@CygRyu).
 
